@@ -1,2 +1,4 @@
-.https {color: red;}
-.text {font-size: 24px;}
+a[href="https://www.youtube.com/"] {color: red;}
+ul + p {font-size: 24px;}
+a[href="https://validator.w3.org/"] {color: red;}
+/*a[href^="https"] {color: red;}* якщо то не правильно*/
